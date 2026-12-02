@@ -5,6 +5,8 @@
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-BigQuery_%C2%B7_KMS_%C2%B7_DLP-4285F4?logo=googlecloud&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-informational)
 
+<img src="docs/cover.png" alt="gcp-data-governance-terraform" width="100%">
+
 Terraform modules that make a BigQuery dataset **governed by default**: every sensitive column carries a policy tag, every table is encrypted with a customer-managed key, access goes to groups instead of people, and a scheduled DLP scan reports the personal data nobody tagged.
 
 This is a reference implementation written from scratch with synthetic data. It encodes patterns I use when running data platforms on GCP, with none of an employer's code or configuration.
@@ -116,6 +118,17 @@ make security   # checkov
 ## Design decisions
 
 The reasoning behind the main choices (why one key per domain, why deny instead of null, why groups only, why sample DLP scans) is in [`docs/decisions.md`](docs/decisions.md).
+
+## Related writing
+
+- [Removing PII from analytical queries without slowing teams down](https://renato425636.github.io/blog/pii-nas-consultas/)
+- [Sharing data across 15 teams without copying tables](https://renato425636.github.io/blog/compartilhar-sem-copiar/)
+
+## Author
+
+**Renato Parente**, Data Engineer · São Paulo, Brazil
+
+[Portfolio](https://renato425636.github.io/) · [Blog](https://renato425636.github.io/blog/) · [LinkedIn](https://linkedin.com/in/renato-assis-schiavon-parente) · [GitHub](https://github.com/Renato425636) · renatoassisparente@gmail.com
 
 ## License
 
